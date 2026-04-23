@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/kopi_cream">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Form Pengajuan Izin"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/kopi_dark"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pilih Tanggal"
+        android:textColor="@color/kopi_dark"/>
+
+    <TextView
+        android:id="@+id/tvTanggalIzin"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="2024-01-01"
+        android:textSize="18sp"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:background="@android:drawable/edit_text"
+        android:textColor="@color/black"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tipe Pengajuan"
+        android:textColor="@color/kopi_dark"/>
+
+    <Spinner
+        android:id="@+id/spTipeIzin"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginBottom="16dp"
+        android:background="@color/white"
+        android:backgroundTint="@color/white"
+        android:paddingStart="0dp"
+        android:paddingEnd="0dp"
+        android:elevation="2dp"/>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Alasan (Wajib Diisi)"
+        android:layout_marginBottom="32dp"
+        app:boxBackgroundColor="@color/white">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etAlasan"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:gravity="top"
+            android:textColor="@color/black"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <Button
+        android:id="@+id/btnAjukanIzin"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="KIRIM PENGAJUAN"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/kopi_medium"
+        android:textStyle="bold"/>
+
+</LinearLayout>

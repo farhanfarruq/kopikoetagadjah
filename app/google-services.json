@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "471750317350",
+    "firebase_url": "https://kopikoetagadjah-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "kopikoetagadjah",
+    "storage_bucket": "kopikoetagadjah.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:471750317350:android:d0e19321270ad13fdcdde7",
+        "android_client_info": {
+          "package_name": "com.example.kopikoetagadjah"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "471750317350-vnvlug8sf88dse7din6mlun7gp3iouq5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.kopikoetagadjah",
+            "certificate_hash": "c244da30d3ee1719c1c6202bcd26c892ff90aebf"
+          }
+        },
+        {
+          "client_id": "471750317350-kul29aohiocvpccjkkl8dkrs7470vdrc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA75PB_10dyyeVO4X1Fuknvs3W66207yiI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "471750317350-kul29aohiocvpccjkkl8dkrs7470vdrc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

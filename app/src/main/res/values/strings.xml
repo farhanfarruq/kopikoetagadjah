@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kopi Koetagadjah</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="presensi_masuk">Presensi Masuk</string>
+    <string name="presensi_keluar">Presensi Keluar</string>
+    <string name="riwayat_presensi">Riwayat Presensi</string>
+    <string name="logout">Logout</string>
+    <string name="ambil_foto">Ambil Foto</string>
+    <string name="submit">Submit</string>
+    <string name="batal">Batal</string>
+    <string name="jam_kerja">Jam Kerja: 08:00 - 17:00</string>
+    <string-array name="shift_array">
+        <item>Shift Pagi (08:00 - 16:00)</item>
+        <item>Shift Sore (16:00 - 00:00)</item>
+        <item>Shift Malam (00:00 - 08:00)</item>
+    </string-array>
+</resources>
